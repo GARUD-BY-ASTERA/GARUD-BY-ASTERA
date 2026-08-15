@@ -1,16 +1,16 @@
-## Hi there 👋
+# GARUD
 
-<!--
-**GARUD-BY-ASTERA/GARUD-BY-ASTERA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Garud is an intelligent AI assistant developed by Astera.
 
-Here are some ideas to get you started:
+## Vision
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Chat with users
+- Understand voice
+- Control the computer
+- Search the web
+- Remember conversations
+- Help in daily tasks
+
+## Version
+
+Garud V1.0 (Development)
