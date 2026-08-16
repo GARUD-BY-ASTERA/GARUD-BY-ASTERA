@@ -1,5 +1,8 @@
+from core.garud import Garud
+
 def main():
-    print("🚀 Garud V1.0 is Online!")
+    garud = Garud()
+    garud.start()
 
 if __name__ == "__main__":
     main()
