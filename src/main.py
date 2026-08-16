@@ -1,25 +1,16 @@
 from core.garud import Garud
+from modules.commands import execute
 
 
 def main():
     garud = Garud()
     garud.start()
 
-    while True:
-        command = input("You: ").strip().lower()
+    running = True
 
-        if command == "hello":
-            print("Garud: Hello! How can I help you?")
-
-        elif command == "version":
-            print(f"Garud: I am GARUD {garud.version}")
-
-        elif command == "exit":
-            print("Garud: Goodbye!")
-            break
-
-        else:
-            print("Garud: Sorry, I don't understand that command.")
+    while running:
+        command = input("You: ")
+        running = execute(command, garud)
 
 
 if __name__ == "__main__":
